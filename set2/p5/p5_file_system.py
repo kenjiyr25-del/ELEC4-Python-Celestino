@@ -11,8 +11,8 @@ Date: 12-6-2026
 
 
 # storage
-# FILENAME = "set2/p5/students.txt"
-FILENAME = "students.txt"
+FILENAME = "set2/p5/students.txt"
+# FILENAME = "students.txt"
 
 # devider
 DELIMITER = "|"

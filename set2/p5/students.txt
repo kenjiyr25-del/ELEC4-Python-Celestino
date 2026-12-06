@@ -3,3 +3,4 @@
 23-LN-0003|Jose NaBayanin|BSIT-3A|91.00
 23-LN-0004|Ana Ants|BSIT-1C|85.75
 23-LN-0005|Knji Celestino|BSIT-4B|95.00
+23-LN-0006|k celestino|BSIT-4B|89.00
